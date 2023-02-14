@@ -13,10 +13,21 @@ Sometimes, the join table represents an idea that lends itself to a better name.
 
 ### Setup
 
-In this directory you will find a `movies_db` directory. Run this command to set up your database:
+1. Ensure that you're **in this lab's folder** within the class repo. Fork and clone this github repo.
+
+2. Open pgAdmin and find the `Database Menu`. It will be located on the **left** side. Make sure the Server and PostgreSQL 15 menus are extended by clicking the dropdown caret.
+
+3. `Right click` on Database and select `Create Database`. A window will open. Name this Database `movies` and hit `save`.
+
+4. Expand the `Database menu`, the `movies menu`, the `Schema menu`, and the `public menu` . Scroll down, right click `Tables` and select `PSQL tool`.
+
+5. Within the PSQL cli use the _import_ (`\i`) psql command to create the `directors`, `movies`, `users` & `users_movies` tables and seed their data. **Make sure of the correct path on your device and run these commands in this order.**
 
 ```
-psql -f seed.sql
+\i /Users/<yourname>/2023/java-seir/labs/sql-joins-lab/movies_db/directors.sql
+\i /Users/<yourname>/2023/java-seir/labs/sql-joins-lab/movies_db/movies.sql
+\i /Users/<yourname>/2023/java-seir/labs/sql-joins-lab/movies_db/users.sql
+\i /Users/<yourname>/2023/java-seir/labs/sql-joins-lab/movies_db/users_movies.sql 
 ```
 
 After that, you should be all set to write the queries requested below.
@@ -55,3 +66,28 @@ As you can see, my `queries.sql` file probably had something like `SELECT * FROM
 ### Deliverables
 
 - A completed `queries.sql` that has SQL queries that accomplish the above four requests.
+
+
+## How to submit homework
+
+### Setup
+
+- Step 1. Fork the repository
+- Step 2. Clone your fork
+
+### Submitting work
+
+- Step 1. Create a folder for the specific homework
+- Step 2. Push to your fork
+- Step 3. Submit a pull request
+- Step 3.1. Add a title and comment
+
+In the comment section, you must add the following:
+
+```text
+* Comfortability [0 to 5]
+* Completeness [0 to 5]
+* What was a win?
+* What was a challenge?
+* Any other comments
+```
